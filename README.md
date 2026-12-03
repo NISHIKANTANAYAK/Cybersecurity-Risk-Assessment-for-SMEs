@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SME-CRA 1.0 — Cybersecurity Risk Assessment for SMEs
 
 **PGDM research + working React / Python analytics prototype**  
@@ -290,3 +291,7 @@ Therefore **do not publish these services to the Internet** or use this prototyp
 ---
 
 **Project emphasis:** Explainable business risk, evidence, management decisions and academic clarity — not cybersecurity scanning or unvalidated claims of protection.
+=======
+# Cybersecurity-Risk-Assessment-for-SMEs
+Cybersecurity Risk Assessment for SMEs DOC
+>>>>>>> 814149a3b3bd247bd2eb659d202351d05c4cabf6

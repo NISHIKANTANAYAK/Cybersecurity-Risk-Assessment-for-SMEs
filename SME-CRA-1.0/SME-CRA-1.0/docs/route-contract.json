@@ -1,0 +1,50 @@
+{
+  "/dashboard": [
+    ["GET", "/api/v1/dashboard/overview"],
+    ["GET", "/api/v1/dashboard/maturity"],
+    ["GET", "/api/v1/dashboard/heatmap"],
+    ["GET", "/api/v1/risks"]
+  ],
+  "/organizations": [
+    ["GET", "/api/v1/organizations"],
+    ["POST", "/api/v1/organizations"],
+    ["GET", "/api/v1/organizations/{organization_id}/assets"],
+    ["POST", "/api/v1/organizations/{organization_id}/assets"]
+  ],
+  "/assessments": [
+    ["GET", "/api/v1/questionnaire"],
+    ["GET", "/api/v1/assessments"],
+    ["POST", "/api/v1/assessments"],
+    ["GET", "/api/v1/assessments/{assessment_id}"],
+    ["PUT", "/api/v1/assessments/{assessment_id}/answers"],
+    ["POST", "/api/v1/assessments/{assessment_id}/calculate"]
+  ],
+  "/risks": [
+    ["GET", "/api/v1/risks"],
+    ["POST", "/api/v1/risks"],
+    ["GET", "/api/v1/threats"],
+    ["GET", "/api/v1/assessments"],
+    ["GET", "/api/v1/organizations/{organization_id}/assets"],
+    ["POST", "/api/v1/risks/{risk_id}/score"],
+    ["GET", "/api/v1/dashboard/heatmap"]
+  ],
+  "/research": [
+    ["GET", "/api/v1/research/sources"],
+    ["GET", "/api/v1/research/statistics"],
+    ["GET", "/api/v1/research/cases"]
+  ],
+  "/financial": [["POST", "/api/v1/financial/calculate"]],
+  "/mitigation": [
+    ["GET", "/api/v1/mitigation/recommendations"]
+  ],
+  "/scenarios": [
+    ["GET", "/api/v1/scenarios"],
+    ["POST", "/api/v1/scenarios/{scenario_code}/run"]
+  ],
+  "/reports": [
+    ["GET", "/api/v1/assessments"],
+    ["GET", "/api/v1/reports/assessment/{assessment_id}.csv"],
+    ["GET", "/api/v1/reports/assessment/{assessment_id}.xlsx"],
+    ["GET", "/api/v1/reports/assessment/{assessment_id}.pdf"]
+  ]
+}
